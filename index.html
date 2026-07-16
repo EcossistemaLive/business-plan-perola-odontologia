@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Business Plan: IPO - Pérola Odontologia</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <title>Proposta: Estruturação do Business Plan IPO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     :root {
-      --live-deep: #06192a;
-      --live-glass: rgba(10, 36, 61, 0.75);
-      --live-glass-hover: rgba(15, 45, 75, 0.90);
-      --glass-blur: blur(20px) saturate(180%);
-      --live-accent: #00e800;
-      --live-accent-dim: rgba(0, 232, 0, 0.15);
-      --live-branco: #ffffff;
-      --live-cinza-claro: #f8f9fa;
-      --border-subtle: rgba(255, 255, 255, 0.1);
-      --border-active: rgba(0, 232, 0, 0.5);
+      /* Padrão de Cores Vidi (Placeholder elegante escuro) */
+      --vidi-bg: #0a0f16;
+      --vidi-surface: #131a26;
+      --vidi-surface-hover: #1b2536;
+      --vidi-accent: #3b82f6; /* Azul Vidi */
+      --vidi-accent-dim: rgba(59, 130, 246, 0.15);
+      --vidi-text: #f1f5f9;
+      --vidi-text-muted: #94a3b8;
+      --vidi-border: rgba(255, 255, 255, 0.08);
+      --vidi-border-focus: rgba(59, 130, 246, 0.5);
     }
 
     * {
@@ -27,29 +27,27 @@
     }
 
     body {
-      background-color: var(--live-deep);
-      color: var(--live-branco);
-      font-family: 'Merriweather', serif;
+      background-color: var(--vidi-bg);
+      color: var(--vidi-text);
+      font-family: 'Inter', sans-serif;
       line-height: 1.6;
-      background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
-      background-attachment: fixed;
     }
 
     h1, h2, h3, h4, h5, h6 {
       font-family: 'Poppins', sans-serif;
       font-weight: 600;
-      color: var(--live-branco);
+      color: var(--vidi-text);
     }
 
-    h1 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--live-accent); }
-    h2 { font-size: 1.8rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-active); padding-bottom: 0.5rem; color: var(--live-accent); }
-    h3 { font-size: 1.4rem; margin-bottom: 1rem; color: var(--live-branco); }
+    h1 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--vidi-accent); }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--vidi-border-focus); padding-bottom: 0.5rem; color: var(--vidi-accent); }
+    h3 { font-size: 1.3rem; margin-bottom: 1rem; color: var(--vidi-text); }
     
-    p, ul, ol { margin-bottom: 1.5rem; }
+    p, ul, ol { margin-bottom: 1.5rem; color: var(--vidi-text-muted); }
     li { margin-bottom: 0.5rem; margin-left: 20px; }
 
     .container {
-      max-width: 1000px;
+      max-width: 900px;
       margin: 0 auto;
       padding: 40px 20px;
     }
@@ -57,42 +55,35 @@
     .header-cover {
       text-align: center;
       margin-bottom: 60px;
-      padding: 40px;
-      background: var(--live-glass);
+      padding: 60px 20px;
+      background: var(--vidi-surface);
       border-radius: 16px;
-      border: 1px solid var(--border-subtle);
+      border: 1px solid var(--vidi-border);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .vidi-logo {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--vidi-accent);
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+      display: inline-block;
     }
 
     .section-card {
-      background: var(--live-glass);
-      backdrop-filter: var(--glass-blur);
-      border: 1px solid var(--border-subtle);
+      background: var(--vidi-surface);
+      border: 1px solid var(--vidi-border);
       border-radius: 16px;
       padding: 40px;
       margin-bottom: 40px;
-      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
       transition: all 0.3s ease;
     }
     
     .section-card:hover {
-      border-color: var(--border-active);
-    }
-
-    .placeholder {
-      background-color: rgba(255, 255, 255, 0.05);
-      border: 1px dashed var(--live-cinza-claro);
-      padding: 20px;
-      border-radius: 8px;
-      color: #aaa;
-      font-style: italic;
-      margin-bottom: 1.5rem;
-    }
-
-    .placeholder::before {
-      content: 'A preencher: ';
-      font-weight: bold;
-      color: var(--live-accent);
-      font-style: normal;
+      border-color: var(--vidi-border-focus);
+      transform: translateY(-2px);
     }
 
     .grid-2 {
@@ -106,9 +97,17 @@
 
     .card-item {
       background: rgba(0, 0, 0, 0.2);
-      padding: 20px;
-      border-radius: 8px;
-      border-left: 4px solid var(--live-accent);
+      padding: 24px;
+      border-radius: 12px;
+      border-left: 4px solid var(--vidi-accent);
+    }
+
+    .card-item h4 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      color: var(--vidi-text);
     }
 
     table {
@@ -118,17 +117,33 @@
     }
     
     th, td {
-      border: 1px solid var(--border-subtle);
-      padding: 12px;
+      border: 1px solid var(--vidi-border);
+      padding: 14px;
       text-align: left;
     }
     
     th {
-      background-color: var(--live-accent-dim);
-      color: var(--live-accent);
+      background-color: var(--vidi-accent-dim);
+      color: var(--vidi-accent);
       font-family: 'Poppins', sans-serif;
     }
+    
+    td {
+      color: var(--vidi-text-muted);
+    }
 
+    .footer-vidi {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 40px;
+      border-top: 1px solid var(--vidi-border);
+      color: var(--vidi-text-muted);
+      font-size: 0.9rem;
+    }
+    .footer-vidi span {
+      color: var(--vidi-accent);
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -136,143 +151,68 @@
   <div class="container">
     
     <div class="header-cover">
-      <h1>Business Plan</h1>
-      <h2>Instituto Pérola Odontologia (IPO)</h2>
-      <p style="opacity: 0.7; margin-bottom: 0;">Desenvolvido por Live Consultoria</p>
+      <div class="vidi-logo">VIDI</div>
+      <h1>Proposta: Construção do Business Plan</h1>
+      <h2 style="border: none; margin-bottom: 0;">Instituto Pérola Odontologia (IPO)</h2>
     </div>
 
-    <!-- 1. SUMÁRIO EXECUTIVO -->
+    <!-- INTRODUÇÃO -->
     <div class="section-card">
-      <h2>1. Sumário Executivo</h2>
-      <p>O presente documento tem como objetivo orientar a estruturação do negócio <strong>Instituto Pérola Odontologia (IPO)</strong>. O instituto surge a partir do sucesso clínico e técnico da matriz Pérola Odontologia, validado pela Dra. Carol e equipe técnica, e visa expandir o alcance da marca por meio de um modelo de negócio em rede (licenciamento ou franquia).</p>
+      <h2>O que é o Business Plan?</h2>
+      <p>Nesta etapa, não estamos apresentando o plano finalizado, mas sim a <strong>proposta de estruturação do Business Plan</strong> do Instituto Pérola Odontologia (IPO). O Business Plan é o documento fundacional que guiará a expansão da clínica, organizando as estratégias de mercado, a modelagem financeira e a formatação do negócio em rede (licenciamento/franquia).</p>
       
-      <p>A expansão será alicerçada em excelência técnica, gestão profissionalizada com <strong>Inteligência Artificial (IA Embarcada)</strong> e blindagem jurídica robusta (SPE/Joint Ventures).</p>
+      <p>Abaixo, detalhamos exatamente <strong>o que será entregue</strong> na versão final do documento após a execução do projeto.</p>
+    </div>
+
+    <!-- O QUE O BUSINESS PLAN APRESENTA -->
+    <div class="section-card">
+      <h2>Estrutura do Documento Final (Entregáveis)</h2>
+      <p>O Business Plan final será dividido nos seguintes pilares estratégicos:</p>
       
-      <h3>1.1 Orçamento do Projeto (Investimento na Estruturação)</h3>
+      <div class="grid-2">
+        <div class="card-item">
+          <h4><i data-lucide="bar-chart-2"></i> 1. O Mercado</h4>
+          <p>Mapeamento das dores do mercado odontológico (retrabalho, falta de gestão), definição das personas (paciente final e franqueado B2B) e análise dos concorrentes diretos e indiretos.</p>
+        </div>
+        
+        <div class="card-item">
+          <h4><i data-lucide="target"></i> 2. O Negócio</h4>
+          <p>Declaração de Visão, Missão e Propósito. Elaboração da matriz SWOT da clínica matriz e definição clara da Proposta de Valor do IPO.</p>
+        </div>
+        
+        <div class="card-item">
+          <h4><i data-lucide="shopping-bag"></i> 3. Mix de Marketing</h4>
+          <p>Definição dos 5 P's (Produto, Praça, Preço, Promoção e Pessoas). Estratégias de atração de sócios e formatação dos serviços comercializados.</p>
+        </div>
+        
+        <div class="card-item">
+          <h4><i data-lucide="dollar-sign"></i> 4. Retorno do Investimento</h4>
+          <p>Modelagem financeira completa: Fluxo de caixa projetado para 5 anos, estimativas de receita vs. custo, e cálculo de Payback do investimento de expansão.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORÇAMENTO -->
+    <div class="section-card">
+      <h2>Orçamento do Projeto</h2>
+      <p>Conforme as alterações e negociações previamente alinhadas, o investimento para a construção deste planejamento e acompanhamento é composto por:</p>
+      
       <table>
-        <tr><th>Categoria</th><th>Valor</th></tr>
-        <tr><td>Blindagem Jurídica e INPI (Dra. Viviane Gazza)</td><td>R$ 18.000,00 (Estimado)</td></tr>
-        <tr><td>Produtização de Negócios e Setup IA Embarcada</td><td>R$ 72.000,00 (Consultoria Base)</td></tr>
-        <tr><td>Infraestrutura e Lançamento (Marketing)</td><td><div class="placeholder">Custos de Lançamento da 1ª Unidade Expansão</div></td></tr>
-        <tr><td><strong>Total a Investir</strong></td><td><div class="placeholder">Somatória Geral</div></td></tr>
+        <tr>
+          <th>Categoria</th>
+          <th>Investimento</th>
+        </tr>
+        <tr>
+          <td>Estruturação de plano de negócio</td>
+          <td>R$ 72.000,00</td>
+        </tr>
       </table>
     </div>
 
-    <!-- 2. O MERCADO -->
-    <div class="section-card">
-      <h2>2. O Mercado</h2>
-      
-      <h3>2.1 Dores e Oportunidades</h3>
-      <ul>
-        <li><strong>Informalidade Metodológica e Gestão Tácita:</strong> Muitos profissionais possuem técnica, mas carecem de conhecimento de gestão, precificação e processos de atendimento padronizados.</li>
-        <li><strong>Falta de IA e Automação:</strong> Alta dependência de mão de obra humana para triagem de currículos e SDR comercial.</li>
-        <li><strong>Retrabalho no Mercado Odontológico:</strong> Pacientes sofrem com entregas clínicas mal executadas por concorrentes (oportunidade para o selo de qualidade Pérola de "zero retrabalho").</li>
-      </ul>
-
-      <h3>2.2 Perfil do Cliente Final (Personas)</h3>
-      <div class="grid-2">
-        <div class="card-item">
-          <h4>Paciente (B2C)</h4>
-          <div class="placeholder">Definir idade, renda, comportamento de compra e necessidades de estética/saúde bucal.</div>
-        </div>
-        <div class="card-item">
-          <h4>Sócio Franqueado/Licenciado (B2B)</h4>
-          <p>Dentistas ou investidores em busca de um modelo de negócios rentável, escalável e com segurança jurídica e tecnológica.</p>
-        </div>
-      </div>
-
-      <h3>2.3 Concorrentes</h3>
-      <div class="placeholder">Mapeamento de grandes redes de clínicas e institutos de mentoria odontológica.</div>
-    </div>
-
-    <!-- 3. O NEGÓCIO -->
-    <div class="section-card">
-      <h2>3. O Negócio</h2>
-      
-      <h3>3.1 Declaração de Visão, Missão e Propósito</h3>
-      <div class="placeholder">
-        <p><strong>Missão:</strong> (Ex: Levar excelência clínica e gestão de ponta para a odontologia)</p>
-        <p><strong>Visão:</strong> (Ex: Ser a maior e mais rentável rede de clínicas parceiras de Goiás até 2028)</p>
-        <p><strong>Propósito:</strong> (Ex: Acabar com o retrabalho odontológico e profissionalizar a saúde)</p>
-      </div>
-
-      <h3>3.2 Diferenciais Competitivos</h3>
-      <ul>
-        <li><strong>Método Clínico Validado:</strong> Qualidade impecável (foco em oclusão e resultado), liderado pela Dra. Carol.</li>
-        <li><strong>Gestão Escalável com IA:</strong> Integração tecnológica cobrindo do RH ao Atendimento (SDR), reduzindo custos fixos.</li>
-        <li><strong>Blindagem Jurídica:</strong> Arquitetura de SPEs e Contratos de Licenciamento robustos, protegendo o ativo principal (A Marca).</li>
-      </ul>
-
-      <h3>3.3 Análise SWOT</h3>
-      <div class="grid-2">
-        <div class="card-item">
-          <h4>Forças (Forças Internas)</h4>
-          <p>Método clínico testado, alta credibilidade da Dra. Carol, networking forte dos fundadores.</p>
-        </div>
-        <div class="card-item">
-          <h4>Fraquezas (Limitações Internas)</h4>
-          <p>Falta atual de manuais de negócios estruturados (sendo suprido pela consultoria).</p>
-        </div>
-        <div class="card-item">
-          <h4>Oportunidades (Mercado)</h4>
-          <p>Expansão rápida através de licenciamento, alta demanda por qualificação técnica.</p>
-        </div>
-        <div class="card-item">
-          <h4>Ameaças (Mercado)</h4>
-          <p>Grandes redes de franquias barateando o mercado, riscos trabalhistas em modelos mal feitos.</p>
-        </div>
-      </div>
-      
-      <h3>3.4 Proposta de Valor</h3>
-      <p>Entregar não apenas um consultório, mas um **Ecossistema de Odontologia** vivo e rentável, blindado legalmente e operado por metodologias eficientes e Inteligência Artificial, garantindo o sucesso do dentista franqueado e a excelência no tratamento do paciente.</p>
-    </div>
-
-    <!-- 4. MIX DE MARKETING -->
-    <div class="section-card">
-      <h2>4. Mix de Marketing (Os 5 P's)</h2>
-      
-      <h3>4.1 Produtos / Serviços</h3>
-      <ul>
-        <li>Serviços Odontológicos de Alta Complexidade (Protocolos, Implantes, Estética).</li>
-        <li>Consultorias e Treinamentos (IPO) para os associados.</li>
-        <li><strong>Licenciamento de Marca / Cotas de JV</strong>.</li>
-      </ul>
-
-      <h3>4.2 Praça (Distribuição)</h3>
-      <div class="placeholder">Locais estratégicos das próximas clínicas, central de apoio do Instituto Pérola em Goiânia.</div>
-
-      <h3>4.3 Preço</h3>
-      <div class="placeholder">Estratégia de precificação dos serviços odontológicos (ticket médio) e do fee de franquia/royalties.</div>
-
-      <h3>4.4 Promoção</h3>
-      <div class="placeholder">Estratégias de lançamento do modelo de sócios e captação de pacientes.</div>
-
-      <h3>4.5 Pessoas</h3>
-      <ul>
-        <li><strong>Gestão Clínica:</strong> Dra. Carol</li>
-        <li><strong>Estratégia e Operação IA:</strong> Luiz Portal (Live Consultoria)</li>
-        <li><strong>Arquitetura Jurídica:</strong> Dra. Viviane Gazza</li>
-        <li><strong>Atendimento:</strong> SDR via IA (LOX) e time de vendas</li>
-      </ul>
-    </div>
-
-    <!-- 5. RETORNO DO INVESTIMENTO -->
-    <div class="section-card">
-      <h2>5. Retorno do Investimento (Projeções)</h2>
-      <div class="placeholder">
-        Tabelas de Fluxo de Caixa Projetado (Ano 1 a Ano 5).<br>
-        Estimativas de Receita Operacional vs. Custos.<br>
-        Cálculo de Payback (Tempo de retorno).
-      </div>
-    </div>
-
-    <!-- 6. PLANO DE AÇÃO -->
-    <div class="section-card">
-      <h2>6. Plano de Ação e Gestão</h2>
-      <div class="placeholder">
-        Cronograma M.A.P.C.A.<br>
-        Metas e KPIs Mensais.
-      </div>
+    <!-- FOOTER VIDI -->
+    <div class="footer-vidi">
+      <p>Desenvolvido por <span>VIDI Consultoria</span></p>
+      <p style="font-size: 0.8rem; opacity: 0.6;">Apresentação Confidencial - Pérola Odontologia</p>
     </div>
 
   </div>
