@@ -3,21 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proposta: Estruturação do Business Plan IPO</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Proposta: Construção do Business Plan IPO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     :root {
-      /* Padrão de Cores Vidi (Placeholder elegante escuro) */
-      --vidi-bg: #0a0f16;
-      --vidi-surface: #131a26;
-      --vidi-surface-hover: #1b2536;
-      --vidi-accent: #3b82f6; /* Azul Vidi */
-      --vidi-accent-dim: rgba(59, 130, 246, 0.15);
-      --vidi-text: #f1f5f9;
-      --vidi-text-muted: #94a3b8;
+      --vidi-bg: #030508;
+      --vidi-surface: rgba(13, 17, 23, 0.7);
+      --vidi-surface-hover: rgba(20, 26, 35, 0.85);
+      --vidi-gold: #C5A059;
+      --vidi-gold-light: #E2C882;
+      --vidi-gold-dim: rgba(197, 160, 89, 0.1);
+      --vidi-text: rgba(255, 255, 255, 0.95);
+      --vidi-text-muted: rgba(139, 149, 161, 0.8);
       --vidi-border: rgba(255, 255, 255, 0.08);
-      --vidi-border-focus: rgba(59, 130, 246, 0.5);
+      --vidi-border-focus: rgba(197, 160, 89, 0.3);
+      --glass-blur: blur(16px);
     }
 
     * {
@@ -33,15 +36,26 @@
       line-height: 1.6;
     }
 
+    /* DEEP SPACE BACKGROUND */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: 
+        radial-gradient(circle at 15% 15%, rgba(197, 160, 89, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(15, 28, 46, 0.45) 0%, transparent 50%);
+      z-index: -2;
+    }
+
     h1, h2, h3, h4, h5, h6 {
-      font-family: 'Poppins', sans-serif;
-      font-weight: 600;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
       color: var(--vidi-text);
     }
 
-    h1 { font-size: 2.5rem; margin-bottom: 1rem; color: var(--vidi-accent); }
-    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--vidi-border-focus); padding-bottom: 0.5rem; color: var(--vidi-accent); }
-    h3 { font-size: 1.3rem; margin-bottom: 1rem; color: var(--vidi-text); }
+    h1 { font-size: 2.8rem; margin-bottom: 1rem; color: var(--vidi-gold-light); }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--vidi-border-focus); padding-bottom: 0.5rem; color: var(--vidi-gold); }
+    h3 { font-size: 1.3rem; margin-bottom: 1rem; color: var(--vidi-text); font-family: 'Inter', sans-serif; font-weight: 600;}
     
     p, ul, ol { margin-bottom: 1.5rem; color: var(--vidi-text-muted); }
     li { margin-bottom: 0.5rem; margin-left: 20px; }
@@ -57,31 +71,37 @@
       margin-bottom: 60px;
       padding: 60px 20px;
       background: var(--vidi-surface);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
       border-radius: 16px;
       border: 1px solid var(--vidi-border);
       box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     }
 
     .vidi-logo {
-      font-family: 'Poppins', sans-serif;
-      font-size: 2rem;
-      font-weight: 700;
-      color: var(--vidi-accent);
-      letter-spacing: 2px;
       margin-bottom: 20px;
       display: inline-block;
+      width: 120px;
+    }
+    
+    .vidi-logo svg {
+      width: 100%;
+      height: auto;
     }
 
     .section-card {
       background: var(--vidi-surface);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
       border: 1px solid var(--vidi-border);
       border-radius: 16px;
       padding: 40px;
       margin-bottom: 40px;
-      transition: all 0.3s ease;
+      transition: all 0.4s ease;
     }
     
     .section-card:hover {
+      background: var(--vidi-surface-hover);
       border-color: var(--vidi-border-focus);
       transform: translateY(-2px);
     }
@@ -96,10 +116,10 @@
     }
 
     .card-item {
-      background: rgba(0, 0, 0, 0.2);
+      background: rgba(0, 0, 0, 0.3);
       padding: 24px;
       border-radius: 12px;
-      border-left: 4px solid var(--vidi-accent);
+      border-left: 3px solid var(--vidi-gold);
     }
 
     .card-item h4 {
@@ -107,7 +127,10 @@
       align-items: center;
       gap: 10px;
       margin-bottom: 10px;
-      color: var(--vidi-text);
+      color: var(--vidi-gold-light);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
     }
 
     table {
@@ -123,9 +146,10 @@
     }
     
     th {
-      background-color: var(--vidi-accent-dim);
-      color: var(--vidi-accent);
-      font-family: 'Poppins', sans-serif;
+      background-color: var(--vidi-gold-dim);
+      color: var(--vidi-gold);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
     }
     
     td {
@@ -141,8 +165,9 @@
       font-size: 0.9rem;
     }
     .footer-vidi span {
-      color: var(--vidi-accent);
+      color: var(--vidi-gold);
       font-weight: 600;
+      letter-spacing: 1px;
     }
   </style>
 </head>
@@ -151,9 +176,19 @@
   <div class="container">
     
     <div class="header-cover">
-      <div class="vidi-logo">VIDI</div>
-      <h1>Proposta: Construção do Business Plan</h1>
-      <h2 style="border: none; margin-bottom: 0;">Instituto Pérola Odontologia (IPO)</h2>
+      <div class="vidi-logo">
+        <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+          <g fill="#ffffff">
+            <path d="M687.78,512.56l-7.66-6.29c-1.04-.85-1.64-2.13-1.64-3.47v-129.66c0-1.35.6-2.62,1.64-3.47l7.66-6.29v-1.72h-35.97v1.72l7.67,6.29c1.04.85,1.64,2.13,1.64,3.47v129.66c0,1.35-.6,2.62-1.64,3.47l-7.67,6.3h0v1.72h35.97v-1.72h0Z"/>
+            <path d="M566.9,361.64h-51.73v1.72l7.67,6.3c1.04.85,1.64,2.13,1.64,3.47v129.66c0,1.35-.6,2.62-1.64,3.47l-7.67,6.3v1.72h51.94c46.39,0,76.39-36.23,76.39-83.09,0-43.43-25.53-69.55-76.6-69.55ZM560.18,511.5h-19.79v-147.07h17.45c51.07,0,66.82,25.49,66.82,72.14,0,42.14-11.92,74.93-64.48,74.93Z"/>
+            <path d="M462.81,363.36l7.66,6.29c1.04.85,1.64,2.13,1.64,3.47v129.66c0,1.35-.6,2.62-1.64,3.47l-7.67,6.3v1.72h35.97v-1.72l-7.66-6.29c-1.04-.85-1.64-2.13-1.64-3.47v-129.66c0-1.35.6-2.62,1.64-3.47l7.66-6.29v-1.72h-35.97v1.72Z"/>
+            <path d="M422.77,363.36l7.67,6.29c1.04.85,1.64,2.13,1.64,3.47v118.58l-63.17-122.97,6.55-5.38v-1.72h-36.71v1.72l14.43,9.98,69.38,135.05c1.65,3.21,4.76,5.35,8.28,5.8v.09s1.25,0,1.25,0h11.77v-1.72l-6.74-11.91v-127.52c0-1.35.6-2.62,1.64-3.47l7.67-6.29v-1.72h-23.64v1.72Z"/>
+          </g>
+          <path fill="#C5A059" d="M316.93,428.48c0,.35-.42.52-.67.28-19.51-19.13-70.62,7.17-70.62,70.69v43.45c-70.06-14.24-124.85-79.37-124.85-157.56,0-27.12,6.38-52.66,17.63-75.05l81.99,36.55,15.7,6.99,1.23,4.95c1.1,4.38,6.22,6.35,9.96,3.79l.84-.56,8.15-5.55-23.66-10.54-94.67-42.21c-13.39-6.29-24.33-16.79-25.73-46.6l150.2,64.76c15.54,6.71,22.35,22.58,18.45,39.06,21.44,14.92,35.59,39.58,36.07,67.56Z"/>
+        </svg>
+      </div>
+      <h1 style="font-family: 'Playfair Display', serif;">Proposta: Construção do Business Plan</h1>
+      <h2 style="border: none; margin-bottom: 0; font-family: 'Inter', sans-serif; font-weight: 300;">Instituto Pérola Odontologia (IPO)</h2>
     </div>
 
     <!-- INTRODUÇÃO -->
@@ -171,22 +206,22 @@
       
       <div class="grid-2">
         <div class="card-item">
-          <h4><i data-lucide="bar-chart-2"></i> 1. O Mercado</h4>
+          <h4><i data-lucide="bar-chart-2" style="color: var(--vidi-gold);"></i> 1. O Mercado</h4>
           <p>Mapeamento das dores do mercado odontológico (retrabalho, falta de gestão), definição das personas (paciente final e franqueado B2B) e análise dos concorrentes diretos e indiretos.</p>
         </div>
         
         <div class="card-item">
-          <h4><i data-lucide="target"></i> 2. O Negócio</h4>
+          <h4><i data-lucide="target" style="color: var(--vidi-gold);"></i> 2. O Negócio</h4>
           <p>Declaração de Visão, Missão e Propósito. Elaboração da matriz SWOT da clínica matriz e definição clara da Proposta de Valor do IPO.</p>
         </div>
         
         <div class="card-item">
-          <h4><i data-lucide="shopping-bag"></i> 3. Mix de Marketing</h4>
+          <h4><i data-lucide="shopping-bag" style="color: var(--vidi-gold);"></i> 3. Mix de Marketing</h4>
           <p>Definição dos 5 P's (Produto, Praça, Preço, Promoção e Pessoas). Estratégias de atração de sócios e formatação dos serviços comercializados.</p>
         </div>
         
         <div class="card-item">
-          <h4><i data-lucide="dollar-sign"></i> 4. Retorno do Investimento</h4>
+          <h4><i data-lucide="dollar-sign" style="color: var(--vidi-gold);"></i> 4. Retorno do Investimento</h4>
           <p>Modelagem financeira completa: Fluxo de caixa projetado para 5 anos, estimativas de receita vs. custo, e cálculo de Payback do investimento de expansão.</p>
         </div>
       </div>
@@ -204,15 +239,15 @@
         </tr>
         <tr>
           <td>Estruturação de plano de negócio</td>
-          <td>R$ 72.000,00</td>
+          <td><strong style="color: var(--vidi-text);">R$ 72.000,00</strong></td>
         </tr>
       </table>
     </div>
 
     <!-- FOOTER VIDI -->
     <div class="footer-vidi">
-      <p>Desenvolvido por <span>VIDI Consultoria</span></p>
-      <p style="font-size: 0.8rem; opacity: 0.6;">Apresentação Confidencial - Pérola Odontologia</p>
+      <p>Desenvolvido por <span>VIDI</span></p>
+      <p style="font-size: 0.8rem; opacity: 0.4;">Apresentação Confidencial - Pérola Odontologia</p>
     </div>
 
   </div>
